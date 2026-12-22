@@ -137,9 +137,6 @@ footer small,.site-footer small{color:#cbd5e1!important;border-color:#334a66}
 .ad-dot[aria-current=true]{background:#2563eb}
 .ad-carousel-control:hover{background:#2563eb}
 
-
-<style>
-
 /* Mobile viewport guard: prevent accidental horizontal page overflow */
 @media (max-width: 768px){
   html,body{width:100%;max-width:100%;overflow-x:clip}
@@ -162,3 +159,15 @@ footer small,.site-footer small{color:#cbd5e1!important;border-color:#334a66}
   .page-content{padding-left:14px!important;padding-right:14px!important}
   .manager-profile-card.executive-card{padding-left:14px!important;padding-right:14px!important}
 }
+
+
+/* Reserved, non-intrusive house-ad placement. No third-party ad code is loaded. */
+.y83-house-ad{width:min(1180px,calc(100% - 40px));margin:26px auto;padding:22px clamp(18px,3vw,30px);display:flex;align-items:center;justify-content:space-between;gap:22px;border:1px solid #dbe5ef;border-radius:18px;background:linear-gradient(110deg,#fff 0%,#f0f5fb 100%);box-shadow:0 10px 30px rgba(20,38,61,.055)}
+.y83-house-ad-copy{min-width:0}
+.y83-house-ad-label{display:block;margin-bottom:7px;color:#64748b;font-size:10px;font-weight:850;letter-spacing:1.6px}
+.y83-house-ad h2{margin:0 0 6px;color:#14263d;font-size:clamp(18px,2.3vw,24px);line-height:1.2}
+.y83-house-ad p{margin:0;color:#64748b;font-size:13px;line-height:1.6}
+.y83-house-ad a{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 17px;border-radius:11px;background:#2563eb;color:#fff;text-decoration:none;font-size:12px;font-weight:800;transition:background .2s,transform .2s}
+.y83-house-ad a:hover{background:#1d4ed8;transform:translateY(-1px)}
+@media(max-width:620px){.y83-house-ad{width:calc(100% - 28px);margin:18px auto;padding:19px 17px;align-items:flex-start;flex-direction:column;gap:14px}.y83-house-ad a{width:100%}}
+@media(prefers-reduced-motion:reduce){.y83-house-ad a{transition:none}}
