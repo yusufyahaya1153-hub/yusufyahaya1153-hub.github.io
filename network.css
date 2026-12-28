@@ -213,3 +213,17 @@ footer small{color:#d0dbe6}
  .manager{padding:25px 22px}
 }
 @media(prefers-reduced-motion:reduce){.hero *,.grid article{transition:none!important}}
+
+/* Homepage contrast pass */
+body{color:#172b40}
+.public-toolbar{background:#10243a!important;color:#fff!important}
+.toolbar-brand,.toolbar-controls label{color:#fff!important}
+.toolbar-controls select{background:#fff!important;color:#172b40!important;border:1px solid #b9c8d8!important}
+.toolbar-controls>span{color:#dce7f1!important}
+.site-header{background:#fff!important}
+.ad-showcase{background:linear-gradient(135deg,#f3f6fa,#e9eef4)!important}
+.ad-showcase-head h2{color:#14263d!important}.ad-showcase-head span{color:#4b6076!important}
+#how,.audiences{background:#f1f4f8!important}
+#how h2,.audiences h2{color:#14263d!important}
+#how p,.audiences p,.grid article p{color:#40566d!important}
+.stats{background:#fff!important}.stats b{color:#14263d!important}.stats span{color:#40566d!important}
