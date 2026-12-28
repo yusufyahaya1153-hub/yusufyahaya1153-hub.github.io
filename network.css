@@ -171,3 +171,45 @@ footer small,.site-footer small{color:#cbd5e1!important;border-color:#334a66}
 .y83-house-ad a:hover{background:#1d4ed8;transform:translateY(-1px)}
 @media(max-width:620px){.y83-house-ad{width:calc(100% - 28px);margin:18px auto;padding:19px 17px;align-items:flex-start;flex-direction:column;gap:14px}.y83-house-ad a{width:100%}}
 @media(prefers-reduced-motion:reduce){.y83-house-ad a{transition:none}}
+
+
+/* Homepage dashboard refinement: stronger hierarchy, contrast and mobile spacing */
+.hero{min-height:590px;gap:clamp(34px,5vw,76px);padding-top:clamp(64px,8vw,100px);padding-bottom:clamp(64px,8vw,100px)}
+.hero>div:first-child{max-width:690px}
+.hero small{display:inline-block;margin-bottom:10px;color:#155c3c;font-size:12px;letter-spacing:1.8px}
+.hero h1{max-width:760px;color:#14263d;font-size:clamp(42px,5.2vw,68px);line-height:1.04}
+.hero h1 em{color:#176b45}
+.hero p{color:#40536a;font-size:17px;line-height:1.8}
+.hero .cta{background:#176b45;color:#fff!important}
+.hero .outline{background:#fff;color:#173b2b!important;border:1px solid #b8cbbd}
+.stats{background:#fff;border-bottom:1px solid #dce5ed}
+.stats>div{border-left:3px solid #176b45}
+.stats b{color:#14263d;font-size:18px}
+.stats span{color:#526477;font-weight:600}
+#how,.audiences{background:#f3f6fa}
+#how>small,.audiences small{color:#176b45}
+#how>h2,.audiences h2{color:#14263d}
+.grid article{background:#fff;border-color:#dce5ed;box-shadow:0 9px 26px rgba(20,38,61,.055)}
+.grid article h3{color:#14263d}
+.grid article p{color:#526477}
+.grid article>b{background:#eaf3ec;color:#176b45}
+.audiences article{background:#fff;border:1px solid #dce5ed;box-shadow:0 9px 26px rgba(20,38,61,.05)}
+.audiences article p{color:#526477}
+.manager{background:linear-gradient(115deg,#10243a,#17486a 70%,#176b45);color:#fff}
+.manager h2{color:#fff}.manager p{color:#e0eaf2}
+footer{background:#10243a;color:#fff}
+footer .logo,footer .logo i,footer div a{color:#fff}
+footer small{color:#d0dbe6}
+@media(max-width:900px){.hero{min-height:0}.hero h1{font-size:clamp(40px,8vw,60px)}}
+@media(max-width:680px){
+ .hero{padding:48px 20px 42px;gap:24px}
+ .hero h1{font-size:clamp(37px,11vw,52px);line-height:1.06;letter-spacing:-1.6px}
+ .hero p{font-size:15px;line-height:1.7}
+ .hero .cta,.hero .outline{width:100%;margin:8px 0 0}
+ .stats{gap:8px;padding:18px 16px}
+ .stats>div{padding:10px 12px}
+ .grid article{padding:22px}
+ .audiences article{padding:23px}
+ .manager{padding:25px 22px}
+}
+@media(prefers-reduced-motion:reduce){.hero *,.grid article{transition:none!important}}
