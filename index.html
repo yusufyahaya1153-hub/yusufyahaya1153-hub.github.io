@@ -333,6 +333,25 @@ a{color:var(--blue)}a:hover{color:var(--blue-dark)}header nav a:hover,footer div
   .executive-facts-four{grid-template-columns:1fr 1fr!important}
 }
 
+
+/* YUSUF83 home dashboard — app-style overview inspired by modern platform workspaces */
+.y83-app-overview{width:min(1180px,calc(100% - 40px));margin:28px auto 8px;padding:25px;border:1px solid #dfe8e1;border-radius:22px;background:linear-gradient(135deg,#fff 0%,#f5f9f5 100%);box-shadow:0 15px 38px rgba(23,59,43,.07)}
+.y83-app-overview-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+.y83-app-kicker{color:#176b45;font-size:10px;font-weight:900;letter-spacing:.16em}
+.y83-app-overview h2{max-width:650px;margin:7px 0 7px;color:#173b2b;font-size:clamp(23px,3vw,31px);letter-spacing:-.8px;line-height:1.18}
+.y83-app-overview p{max-width:650px;margin:0;color:#65756a;font-size:13px;line-height:1.65}
+.y83-app-status{display:inline-flex;align-items:center;gap:8px;padding:8px 11px;border:1px solid #cfe6d6;border-radius:99px;background:#edf8f0;color:#24613c;font-size:10px;font-weight:800}
+.y83-app-status i{width:7px;height:7px;border-radius:50%;background:#2eaa61}
+.y83-app-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.y83-app-tiles a{display:flex;flex-direction:column;align-items:flex-start;min-height:170px;padding:17px;border:1px solid #e1e9e1;border-radius:15px;background:#fff;color:#20352b;text-decoration:none;transition:transform .18s,border-color .18s,box-shadow .18s}
+.y83-app-tiles a:hover{transform:translateY(-3px);border-color:#a9c9b1;box-shadow:0 12px 25px rgba(23,59,43,.09)}
+.y83-tile-icon{display:grid;place-items:center;width:34px;height:34px;margin-bottom:13px;border-radius:10px;background:#eaf4ec;color:#176b45;font-size:18px;font-weight:900}
+.y83-app-tiles b{font-size:13px;color:#173b2b}
+.y83-app-tiles small{margin-top:6px;color:#68766d;font-size:11px;font-weight:500;letter-spacing:0;text-transform:none;line-height:1.5}
+.y83-app-tiles em{margin-top:auto;padding-top:14px;color:#176b45;font-size:11px;font-style:normal;font-weight:850}
+@media(max-width:850px){.y83-app-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.y83-app-overview{width:calc(100% - 26px);margin:18px auto 5px;padding:17px;border-radius:17px}.y83-app-overview-head{margin-bottom:15px}.y83-app-tiles{grid-template-columns:1fr}.y83-app-tiles a{min-height:145px}}
+
 </style>
 </head>
 <body>
@@ -440,6 +459,17 @@ a{color:var(--blue)}a:hover{color:var(--blue-dark)}header nav a:hover,footer div
       </article>
     </div>
   </section>
+
+<section class="y83-app-overview" aria-label="YUSUF83 Ads platform overview">
+ <div class="y83-app-overview-head"><div><span class="y83-app-kicker">PLATFORM OVERVIEW</span><h2>Your advertising workspace, clearly connected.</h2><p>Explore the main areas of YUSUF83 Ads, from campaign enquiries to publisher information and support.</p></div><span class="y83-app-status"><i></i> Platform overview</span></div>
+ <div class="y83-app-tiles">
+  <a href="advertise.html"><span class="y83-tile-icon">↗</span><b>Advertising solutions</b><small>Explore campaign formats and submit an enquiry.</small><em>Explore services →</em></a>
+  <a href="advertiser-portal.html"><span class="y83-tile-icon">▣</span><b>Advertiser workspace</b><small>Find guidance for campaign submissions and requests.</small><em>Open workspace →</em></a>
+  <a href="publisher.html"><span class="y83-tile-icon">▤</span><b>Publisher network</b><small>Learn about publisher opportunities and standards.</small><em>Learn more →</em></a>
+  <a href="partners.html"><span class="y83-tile-icon">◇</span><b>Business partnerships</b><small>Discover collaboration and partnership information.</small><em>View partnerships →</em></a>
+ </div>
+</section>
+
   <aside class="y83-house-ad" aria-label="Advertising information">
     <div class="y83-house-ad-copy">
       <span class="y83-house-ad-label">ADVERTISING INFORMATION</span>
