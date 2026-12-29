@@ -139,6 +139,40 @@ body{background:#eef2f7!important;color:#17283b!important}
 #supportThreads,#supportMessages{background:#fff!important;color:#20374f!important;border-color:#cbd8e6!important}
 #supportThreads button{background:#fff!important;color:#20374f!important}#supportThreads button small{color:#465a70!important}
 @media(max-width:620px){.topbar{padding:12px 16px}.top-links a{color:#fff!important}.hero{padding:32px 18px!important}}
+
+/* Netlify-inspired YUSUF83 app workspace: clear navigation, overview and responsive layout */
+#dashPanel{display:grid;grid-template-columns:250px minmax(0,1fr);gap:18px;align-items:start}
+#dashPanel[hidden]{display:none!important}
+.workspace-top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:17px 20px;border:1px solid #d5e0eb;border-radius:17px;background:linear-gradient(115deg,#fff,#f5f9fd);box-shadow:0 8px 24px rgba(16,36,58,.045)}
+.workspace-top-main{display:flex;align-items:center;gap:12px;min-width:0}
+.workspace-app-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:13px;background:linear-gradient(145deg,#176b45,#102f4b);color:#fff;font-weight:900;letter-spacing:-1px}
+.workspace-top h2{margin:0;font-size:16px;color:#10243a}
+.workspace-top p{margin:3px 0 0;color:#60748a;font-size:12px}
+.workspace-top-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.workspace-ready{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:99px;background:#eaf7ef;color:#17633b;font-size:11px;font-weight:800}
+.workspace-ready:before{content:"";width:7px;height:7px;border-radius:50%;background:#20a45b}
+.workspace-search{width:min(240px,100%);min-height:39px;padding:8px 12px;border:1px solid #d5e0eb;border-radius:10px;background:#fff;color:#17283b;font-size:12px}
+.manager-menu{grid-column:1;grid-row:2;display:flex;flex-direction:column;gap:8px;position:sticky;top:16px;margin:0;padding:10px;border:1px solid #d9e3ed;border-radius:17px;background:#fff;box-shadow:0 8px 24px rgba(16,36,58,.045)}
+.manager-menu:before{content:"WORKSPACE NAVIGATION";padding:8px 10px 5px;color:#7a8ca0;font-size:9px;font-weight:900;letter-spacing:.14em}
+.manager-menu button{min-height:66px;padding:12px 12px 12px 48px;border-radius:12px;box-shadow:none;font-size:12px}
+.manager-menu button:before{left:12px;top:14px}
+.manager-menu button:hover{transform:translateX(2px)}
+.manager-view{grid-column:2;min-width:0}
+.manager-view .card{margin-bottom:0}
+#opsOverview .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.overview-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-top:17px}
+.overview-shortcut{display:block;padding:15px;border:1px solid #dfe8f1;border-radius:13px;background:#fbfdff;color:#183b5b;text-decoration:none;transition:transform .18s,border-color .18s,box-shadow .18s}
+.overview-shortcut:hover{transform:translateY(-2px);border-color:#9bbbd8;box-shadow:0 8px 18px #173b5b10}
+.overview-shortcut b{display:block;font-size:12px}
+.overview-shortcut span{display:block;margin-top:5px;color:#63778d;font-size:11px;line-height:1.45}
+.overview-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:17px}
+.overview-flow div{padding:12px;border:1px solid #e1e9f1;border-radius:12px;background:#f8fafc}
+.overview-flow b{display:block;color:#183b5b;font-size:11px}
+.overview-flow span{display:block;margin-top:4px;color:#667b90;font-size:10px;line-height:1.45}
+.overview-section-title{margin:22px 0 8px;color:#10243a;font-size:14px}
+@media(max-width:900px){#dashPanel{grid-template-columns:1fr}.workspace-top,.manager-menu,.manager-view{grid-column:1;grid-row:auto}.manager-menu{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.manager-menu:before{grid-column:1/-1}.manager-view{min-width:0}#opsOverview .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.workspace-top{padding:14px}.workspace-top-actions{width:100%}.workspace-search{width:100%;flex:1}.manager-menu{grid-template-columns:1fr}.manager-menu button{min-height:62px}.overview-shortcuts{grid-template-columns:1fr}.overview-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace-top h2{font-size:14px}}
+
 </style>
 </head>
 <body>
@@ -157,6 +191,11 @@ body{background:#eef2f7!important;color:#17283b!important}
 <button class="btn login-submit" id="loginButton" type="submit">Sign in securely</button>
 </form></section>
 <section id="dashPanel" hidden>
+<div class="workspace-top">
+ <div class="workspace-top-main"><span class="workspace-app-icon" aria-hidden="true">83</span><div><h2>YUSUF83 Ads workspace</h2><p>Platform operations · Campaigns · Audience insights</p></div></div>
+ <div class="workspace-top-actions"><span class="workspace-ready">Manager area</span><input class="workspace-search" id="managerNavSearch" type="search" placeholder="Find a workspace section…" aria-label="Find a manager section"></div>
+</div>
+
 <nav class="manager-menu" aria-label="Manager sections"><button type="button" data-manager-view="advertiserSubmissions">1. Advertiser submissions<span>Review and manage requests</span></button><button type="button" data-manager-view="websiteAnalytics">2. Website Traffic &amp; Visitors<span>Traffic and visitor reports</span></button><button type="button" data-manager-view="supportInbox">3. Direct Support Inbox<span>Read and reply to messages</span></button><button type="button" data-manager-view="opsOverview" aria-current="page">4. Operations overview<span>Platform summary and controls</span></button></nav>
 <section class="manager-view" id="opsOverview">
 <section class="card">
@@ -164,8 +203,21 @@ body{background:#eef2f7!important;color:#17283b!important}
 <div class="stats">
 <div class="stat"><b id="totalCount">0</b><span>Total requests</span></div><div class="stat"><b id="pendingCount">0</b><span>Pending review</span></div><div class="stat"><b id="approvedCount">0</b><span>Approved / paid</span></div><div class="stat"><b id="publishedCount">0</b><span>Published</span></div>
 <div class="stat"><b id="impressionsCount">0</b><span>Impressions</span></div><div class="stat"><b id="clicksCount">0</b><span>Clicks</span></div><div class="stat"><b id="ctrCount">0%</b><span>Click-through rate</span></div><div class="stat"><b id="queueCount">0</b><span>Records loaded</span></div>
-</div></section>
-</section>
+</div>
+<div class="overview-section-title">Quick access</div>
+<div class="overview-shortcuts">
+ <a class="overview-shortcut" href="#advertiserSubmissions" data-jump-view="advertiserSubmissions"><b>Advertiser requests ↗</b><span>Review new submissions and campaign status.</span></a>
+ <a class="overview-shortcut" href="#websiteAnalytics" data-jump-view="websiteAnalytics"><b>Traffic analytics ↗</b><span>Explore visits, devices, countries and traffic sources.</span></a>
+ <a class="overview-shortcut" href="#supportInbox" data-jump-view="supportInbox"><b>Support inbox ↗</b><span>Open visitor conversations and respond to enquiries.</span></a>
+</div>
+<div class="overview-section-title">Campaign workflow</div>
+<div class="overview-flow" aria-label="Campaign workflow">
+ <div><b>01 · Enquiry</b><span>Advertiser submits campaign details.</span></div>
+ <div><b>02 · Review</b><span>Manager checks the request and creative.</span></div>
+ <div><b>03 · Confirmation</b><span>Approved campaign follows the agreed process.</span></div>
+ <div><b>04 · Reporting</b><span>Published activity is monitored and reported.</span></div>
+</div>
+</section></section>
 <section class="manager-view" id="websiteAnalytics" hidden><section class="card">
 <div class="workspace-head"><div><h2>Website Traffic &amp; Visitors</h2><p class="subtle">First-party visitor estimates from this website. Active means seen within the last 5 minutes.</p></div><button class="btn secondary" id="refreshAnalytics" type="button">Refresh analytics</button></div>
 <div class="stats">
@@ -191,7 +243,24 @@ body{background:#eef2f7!important;color:#17283b!important}
 </section>
 </main>
 <footer>© <span id="year"></span> YUSUF83 Ads · Secure manager area</footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js">
+const managerNavSearch=$("managerNavSearch");
+if(managerNavSearch){
+ managerNavSearch.addEventListener("input",()=>{
+  const q=managerNavSearch.value.trim().toLowerCase();
+  document.querySelectorAll(".manager-menu [data-manager-view]").forEach(btn=>{
+   btn.hidden=!!q&&!btn.textContent.toLowerCase().includes(q);
+  });
+ });
+}
+document.querySelectorAll("[data-jump-view]").forEach(link=>link.addEventListener("click",event=>{
+ event.preventDefault();
+ const target=link.dataset.jumpView;
+ const button=document.querySelector('[data-manager-view="'+target+'"]');
+ if(button)button.click();
+}));
+
+</script>
 <script>
 "use strict";
 const SUPABASE_URL="https://yibyxhikvmiqlshrlhfz.supabase.co";
